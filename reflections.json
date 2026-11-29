@@ -4442,5 +4442,16 @@
       "color": "#3E4337",
       "fontFamily": "'Gowun Dodum', sans-serif"
     }
+  },
+  {
+    "id": 405,
+    "text": "골목 어귀를 돌아서면\n번지는 노란 볕살 한 조각\n\n지친 어깨를 쓸어내리며\n가만히 문을 두드리는 온기\n\n오늘도 수고 많았다며\n스스로를 안아주는 저녁",
+    "createdAt": "2026-11-29",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
