@@ -4508,5 +4508,16 @@
       "color": "#4A3B32",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 411,
+    "text": "투명한 유리창에 손끝으로 그은 길\n어두운 밤을 건너는 가로등 불빛이\n조용히 번져 나를 물들이고\n\n서두르지 않아도 괜찮다며\n젖은 어깨를 조용히 감싸 안는다",
+    "createdAt": "2026-12-03",
+    "hearts": 0,
+    "style": {
+      "background": "#161922",
+      "color": "#D8E0EB",
+      "fontFamily": "'Noto Serif KR', serif"
+    }
   }
 ]
