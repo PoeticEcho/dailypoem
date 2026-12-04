@@ -4519,5 +4519,16 @@
       "color": "#D8E0EB",
       "fontFamily": "'Noto Serif KR', serif"
     }
+  },
+  {
+    "id": 412,
+    "text": "노란 편지처럼 쌓인 길 위로\n느린 발걸음 하나 얹어본다\n\n가만히 밟히는 마음마다\n오늘도 수고했다 다독이는\n다정한 노을이 번진다",
+    "createdAt": "2026-12-04",
+    "hearts": 0,
+    "style": {
+      "background": "#FBF8F3",
+      "color": "#3C342C",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
