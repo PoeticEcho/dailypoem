@@ -4530,5 +4530,16 @@
       "color": "#3C342C",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 413,
+    "text": "조용히 가라앉은\n작은 찻잎 하나\n\n지나온 시간의 결이\n바닥에 맑게 누워\n\n마음의 깊이를 돋우는\n은은한 온기여라",
+    "createdAt": "2026-12-05",
+    "hearts": 0,
+    "style": {
+      "background": "#F7F3EE",
+      "color": "#4A3B32",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
