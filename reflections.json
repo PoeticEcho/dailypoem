@@ -4552,5 +4552,38 @@
       "color": "#4E3E32",
       "fontFamily": "'MaruBuri', serif"
     }
+  },
+  {
+    "id": 415,
+    "text": "새벽 네 시의 푸른 안개 속에서\n고요히 식어가는\n물 한 모금을 마신다\n\n조용히 속도를 낮추어 가며\n상처의 온도를 품어주는\n어두운 새벽의 다정한 손길",
+    "createdAt": "2026-12-06",
+    "hearts": 0,
+    "style": {
+      "background": "#F4F6F7",
+      "color": "#2D3748",
+      "fontFamily": "'Nanum Myeongjo', serif"
+    }
+  },
+  {
+    "id": 416,
+    "text": "흐린 창가에 손끝을 대고\n작은 길 하나 남겨봅니다\n\n번지는 불빛 속으로\n가만히 스며드는\n오늘의 슬며시 온기",
+    "createdAt": "2026-12-06",
+    "hearts": 0,
+    "style": {
+      "background": "#F4F6F7",
+      "color": "#2D3748",
+      "fontFamily": "'Nanum Myeongjo', serif"
+    }
+  },
+  {
+    "id": 417,
+    "text": "오래 품은 마음처럼\n보풀이 일어난 스웨터의 품\n\n모난 네 어깨를 감싸 쥐며\n다 괜찮다, 조용히 토닥이는\n따스한 낡음의 온기여",
+    "createdAt": "2026-12-06",
+    "hearts": 0,
+    "style": {
+      "background": "#F7F3EE",
+      "color": "#4A3B32",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
