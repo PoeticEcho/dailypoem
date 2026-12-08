@@ -4596,5 +4596,16 @@
       "color": "#EAE6DE",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 419,
+    "text": "느린 걸음으로 디디는 보도블록 위\n노란 편지처럼 차곡히 쌓이는 잎들\n\n조급해하지 않아도 괜찮다고\n오늘도 참 잘 걸어왔다고\n길이 조용히 어깨를 토닥인다",
+    "createdAt": "2026-12-08",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
