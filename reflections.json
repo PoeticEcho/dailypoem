@@ -4607,5 +4607,16 @@
       "color": "#4E3E32",
       "fontFamily": "'MaruBuri', serif"
     }
+  },
+  {
+    "id": 420,
+    "text": "지지직 주파수 너머로\n스며드는 오래된 재즈 선율\n\n바늘 끝에 얹힌 밤이\n조용히 체온을 데운다",
+    "createdAt": "2026-12-09",
+    "hearts": 0,
+    "style": {
+      "background": "#1C2026",
+      "color": "#E3E7ED",
+      "fontFamily": "'Noto Serif KR', serif"
+    }
   }
 ]
