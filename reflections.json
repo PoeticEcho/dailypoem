@@ -4618,5 +4618,16 @@
       "color": "#E3E7ED",
       "fontFamily": "'Noto Serif KR', serif"
     }
+  },
+  {
+    "id": 421,
+    "text": "닳아진 마루 끝에 앉아\n하늘을 올려다보면\n\n백 년 전의 그 눈길로\n흘러가는 구름 한 점\n\n세월은 저만치 흘러도\n마음은 고요히 제자리에",
+    "createdAt": "2026-12-11",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
