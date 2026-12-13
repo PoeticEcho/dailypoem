@@ -4662,5 +4662,38 @@
       "color": "#3C342C",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 425,
+    "text": "창밖의 대나무는\n바람을 거스르지 않고\n\n몸을 낮춘 억새가\n스스로를 안아줄 때\n\n비로소 마음은\n유연해지는 법이다",
+    "createdAt": "2026-12-14",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
+  },
+  {
+    "id": 426,
+    "text": "세차게 부는 바람 속에서\n몸을 눕히는 억새의 춤을 본다\n\n꺾이지 않기 위해 오히려\n더 유연하게 허리를 낮추는\n저 푸른 대나무의 고요한 지혜",
+    "createdAt": "2026-12-14",
+    "hearts": 0,
+    "style": {
+      "background": "#F5F3ED",
+      "color": "#3E4337",
+      "fontFamily": "'Gowun Dodum', sans-serif"
+    }
+  },
+  {
+    "id": 427,
+    "text": "간이역 벤치 끝에 앉아\n스치는 바람을 바라보네\n\n지나온 모든 길들이\n이름 없는 풍경이 되고\n\n고단한 너의 어깨 위로\n다정한 온기가 스며드는\n그런 저녁이기를",
+    "createdAt": "2026-12-14",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
