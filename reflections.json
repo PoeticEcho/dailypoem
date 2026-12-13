@@ -4651,5 +4651,16 @@
       "color": "#EAE6DE",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 424,
+    "text": "노란 편지처럼 쌓인 길을 따라\n느린 발걸음이 가만히 닿는다\n\n지친 하루의 끝에서\n누군가 건네는 온기처럼\n조용히 물드는 마음",
+    "createdAt": "2026-12-13",
+    "hearts": 0,
+    "style": {
+      "background": "#FBF8F3",
+      "color": "#3C342C",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
