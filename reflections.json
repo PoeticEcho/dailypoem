@@ -4695,5 +4695,16 @@
       "color": "#4E3E32",
       "fontFamily": "'MaruBuri', serif"
     }
+  },
+  {
+    "id": 428,
+    "text": "새벽 네 시의 푸른 안개 속을\n혼자서 조용히 건너오는 물 한 모금\n\n식어버린 온기 속에서도\n지친 마음 하나는 깊이 적시는구나",
+    "createdAt": "2026-12-15",
+    "hearts": 0,
+    "style": {
+      "background": "#F4F6F7",
+      "color": "#2D3748",
+      "fontFamily": "'Nanum Myeongjo', serif"
+    }
   }
 ]
