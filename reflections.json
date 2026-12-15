@@ -4706,5 +4706,16 @@
       "color": "#2D3748",
       "fontFamily": "'Nanum Myeongjo', serif"
     }
+  },
+  {
+    "id": 429,
+    "text": "잔잔한 수면 위로\n하얗게 부서지는 낮의 조각들\n\n어지러운 마음 하나 내려놓으면\n그저 흘러가는 물결을 닮아\n\n잘게 부서지며 빛나는 오늘\n너의 흔들림마저\n아름다운 눈부심이기를",
+    "createdAt": "2026-12-16",
+    "hearts": 0,
+    "style": {
+      "background": "#FBF8F3",
+      "color": "#3C342C",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
