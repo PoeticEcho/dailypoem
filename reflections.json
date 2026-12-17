@@ -4728,5 +4728,16 @@
       "color": "#3C342C",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 431,
+    "text": "잠들지 못한 푸른 안개 속에서\n유리잔에 담긴 미지근한 물 한 모금\n\n조용히 속을 적시는 온기가\n오늘의 아픔을 가만히 감싸 안는다",
+    "createdAt": "2026-12-17",
+    "hearts": 0,
+    "style": {
+      "background": "#F4F6F7",
+      "color": "#2D3748",
+      "fontFamily": "'Nanum Myeongjo', serif"
+    }
   }
 ]
