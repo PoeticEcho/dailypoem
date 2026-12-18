@@ -4739,5 +4739,16 @@
       "color": "#2D3748",
       "fontFamily": "'Nanum Myeongjo', serif"
     }
+  },
+  {
+    "id": 432,
+    "text": "푸른 안개 자욱한 새벽 네 시\n홀로 깨어 마시는 미지근한 물\n\n가만히 목을 적시는 온기가\n마음의 깊은 곳까지 스며든다",
+    "createdAt": "2026-12-18",
+    "hearts": 0,
+    "style": {
+      "background": "#F4F6F7",
+      "color": "#2D3748",
+      "fontFamily": "'Nanum Myeongjo', serif"
+    }
   }
 ]
