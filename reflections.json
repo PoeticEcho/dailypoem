@@ -4750,5 +4750,16 @@
       "color": "#2D3748",
       "fontFamily": "'Nanum Myeongjo', serif"
     }
+  },
+  {
+    "id": 433,
+    "text": "유리창에 내려앉는\n하얀 서글픔의 기척\n\n모서리 뾰족했던\n우리의 하루가 지고\n\n소음마저 포근히 잠드는\n하얗고 깊은 밤,\n너의 마음에 눈이 내린다",
+    "createdAt": "2026-12-19",
+    "hearts": 0,
+    "style": {
+      "background": "#1C2026",
+      "color": "#E3E7ED",
+      "fontFamily": "'Noto Serif KR', serif"
+    }
   }
 ]
