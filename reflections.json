@@ -4772,5 +4772,38 @@
       "color": "#4E3E32",
       "fontFamily": "'MaruBuri', serif"
     }
+  },
+  {
+    "id": 435,
+    "text": "오래된 LP판 바늘 끝에서\n조용히 피어나는 푸른 재즈\n\n모난 마음의 결을 따라\n다정히 쓸어내려 주는\n스물두 번째의 숨결처럼",
+    "createdAt": "2026-12-20",
+    "hearts": 0,
+    "style": {
+      "background": "#1C2026",
+      "color": "#E3E7ED",
+      "fontFamily": "'Noto Serif KR', serif"
+    }
+  },
+  {
+    "id": 436,
+    "text": "부서지는 햇살 아래\n수많은 은빛 조각들이 떠다니고\n\n잘게 흔들리는 마음마다\n눈부신 물결이 피어난다\n\n너의 슬픔도 저토록\n환하게 부서지기를",
+    "createdAt": "2026-12-20",
+    "hearts": 0,
+    "style": {
+      "background": "#FBF8F3",
+      "color": "#3C342C",
+      "fontFamily": "'Gowun Batang', serif"
+    }
+  },
+  {
+    "id": 437,
+    "text": "식탁 위에 놓인\n따스한 밥 한 그릇에서\n모서리 허연 김이 피어오르고\n\n지친 손등을 스치던\n캔커피 하나의 묵직한 온도",
+    "createdAt": "2026-12-20",
+    "hearts": 0,
+    "style": {
+      "background": "#F7F3EE",
+      "color": "#4A3B32",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
