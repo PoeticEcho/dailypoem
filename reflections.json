@@ -4805,5 +4805,16 @@
       "color": "#4A3B32",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 438,
+    "text": "벽에 걸린 달력의 장수가\n눈에 띄게 얇아진 저녁,\n조용히 식어가는 찻잔을 만져본다\n\n이루지 못한 이름들은 덮어두고\n모진 바람 속을 걸어 나와\n오늘까지 견뎌낸 우리의 발자국을\n가만히 쓰다듬는 밤",
+    "createdAt": "2026-12-21",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
