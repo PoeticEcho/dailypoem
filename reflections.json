@@ -4827,5 +4827,16 @@
       "color": "#4A3B32",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 440,
+    "text": "까만 판 위에 바늘이 누우면\n낮은 음의 재즈가 피어오르고\n\n지친 하루의 모서리마다\n따스한 온기가 스며든다",
+    "createdAt": "2026-12-23",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
