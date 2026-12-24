@@ -4838,5 +4838,16 @@
       "color": "#4E3E32",
       "fontFamily": "'MaruBuri', serif"
     }
+  },
+  {
+    "id": 441,
+    "text": "간이역 벤치 끝에 앉아\n스쳐 가는 바람을 본다\n\n누군가 두고 간 온기가\n잠시 옷깃을 스치고\n\n길 떠나는 여행자의 발소리가\n고요히 저무는 저녁을\n따스하게 감싸 안는다",
+    "createdAt": "2026-12-24",
+    "hearts": 0,
+    "style": {
+      "background": "#FBF8F3",
+      "color": "#3C342C",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
