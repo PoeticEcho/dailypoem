@@ -4860,5 +4860,16 @@
       "color": "#2D3748",
       "fontFamily": "'Nanum Myeongjo', serif"
     }
+  },
+  {
+    "id": 443,
+    "text": "버스 창가에 손끝을 대고\n작은 길 하나를 그려본다\n빛이 번지는 저녁의 거리\n\n조금 돌아가더라도 괜찮아\n물결처럼 번지는 불빛이\n조용히 어깨를 감싸 안는다",
+    "createdAt": "2026-12-26",
+    "hearts": 0,
+    "style": {
+      "background": "#161922",
+      "color": "#D8E0EB",
+      "fontFamily": "'Noto Serif KR', serif"
+    }
   }
 ]
