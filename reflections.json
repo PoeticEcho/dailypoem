@@ -4871,5 +4871,16 @@
       "color": "#D8E0EB",
       "fontFamily": "'Noto Serif KR', serif"
     }
+  },
+  {
+    "id": 444,
+    "text": "미지근한 바람 불어오는 골목길에\n풀벌레 숨소리 가만히 섞여들고\n\n하루를 품에 안듯\n세상은 저물어\n다정히 고요해진다",
+    "createdAt": "2026-12-27",
+    "hearts": 0,
+    "style": {
+      "background": "#F5F3ED",
+      "color": "#3E4337",
+      "fontFamily": "'Gowun Dodum', sans-serif"
+    }
   }
 ]
