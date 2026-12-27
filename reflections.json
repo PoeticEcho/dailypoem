@@ -4882,5 +4882,38 @@
       "color": "#3E4337",
       "fontFamily": "'Gowun Dodum', sans-serif"
     }
+  },
+  {
+    "id": 445,
+    "text": "조용히 덮어둔 책장을 넘기다\n문득 멈춰 선 바랜 밑줄 하나\n\n잊고 지낸 지난 계절의 안부가\n여전히 그곳에 머물러 있어\n가만히 눈을 감아본다\n\n모난 마음 둥글게 적시며\n오늘도 수고한 너에게 닿기를",
+    "createdAt": "2026-12-27",
+    "hearts": 0,
+    "style": {
+      "background": "#F7F3EE",
+      "color": "#4A3B32",
+      "fontFamily": "'Gowun Batang', serif"
+    }
+  },
+  {
+    "id": 446,
+    "text": "닳아진 팔꿈치 보풀 안에서\n오래 품어온 온기가 피어난다\n\n모난 길 지나며 닳아진 밑창도\n오늘 밤은 나를 포근히 안아주네",
+    "createdAt": "2026-12-27",
+    "hearts": 0,
+    "style": {
+      "background": "#F7F3EE",
+      "color": "#4A3B32",
+      "fontFamily": "'Gowun Batang', serif"
+    }
+  },
+  {
+    "id": 447,
+    "text": "돌담 끝에 맺힌 작은 물방울 하나\n하늘의 여린 눈물이 고여 있다\n\n지나간 비바람이 씻어준 자리\n풀잎마다 투명한 숨이 차오르고\n\n무거웠던 네 마음의 먼지도\n오늘처럼 말갛게 씻겨 내려가\n조용히 빛나는 하루이기를",
+    "createdAt": "2026-12-27",
+    "hearts": 0,
+    "style": {
+      "background": "#F2F5F1",
+      "color": "#2E4235",
+      "fontFamily": "'Gowun Dodum', sans-serif"
+    }
   }
 ]
