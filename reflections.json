@@ -4915,5 +4915,16 @@
       "color": "#2E4235",
       "fontFamily": "'Gowun Dodum', sans-serif"
     }
+  },
+  {
+    "id": 448,
+    "text": "무거워진 어깨를 쓸어내릴 때\n서둘러 건네는 위로 대신\n\n조용히 찻잔을 밀어주며\n반 박자 늦게 맞추는 눈빛\n그 온기로 충분하던 저녁",
+    "createdAt": "2026-12-28",
+    "hearts": 0,
+    "style": {
+      "background": "#F7F3EE",
+      "color": "#4A3B32",
+      "fontFamily": "'Gowun Batang', serif"
+    }
   }
 ]
