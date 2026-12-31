@@ -4948,5 +4948,16 @@
       "color": "#4A3B32",
       "fontFamily": "'Gowun Batang', serif"
     }
+  },
+  {
+    "id": 451,
+    "text": "바닷가 작은 물결 위로\n낮의 조각들이 부서져 내린다\n\n흔들려도 괜찮다고\n눈부시게 피어오르는\n저 푸른 웃음처럼",
+    "createdAt": "2026-12-31",
+    "hearts": 0,
+    "style": {
+      "background": "#F4F6F7",
+      "color": "#2D3748",
+      "fontFamily": "'Nanum Myeongjo', serif"
+    }
   }
 ]
