@@ -4959,5 +4959,16 @@
       "color": "#2D3748",
       "fontFamily": "'Nanum Myeongjo', serif"
     }
+  },
+  {
+    "id": 452,
+    "text": "서두르지 않는 눈길이\n내 마음에 오래 머물다 갈 때\n\n가만히 건네오는 온기가\n어두운 방을 조용히 밝힌다",
+    "createdAt": "2027-01-01",
+    "hearts": 0,
+    "style": {
+      "background": "#FAF6F0",
+      "color": "#4E3E32",
+      "fontFamily": "'MaruBuri', serif"
+    }
   }
 ]
